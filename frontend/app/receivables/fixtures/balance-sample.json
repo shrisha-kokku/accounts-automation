@@ -1,0 +1,9 @@
+{
+  "asOf": "2026-12-06",
+  "currency": "INR",
+  "invoices": [
+    { "reference": "SAMPLE-001", "customer": "Sample Northstar Services", "dueDate": "2026-12-01", "amountMinor": 5000000, "receivedMinor": 2000000 },
+    { "reference": "SAMPLE-002", "customer": "Sample Cedar Studio", "dueDate": "2026-12-06", "amountMinor": 1800000, "receivedMinor": 0 },
+    { "reference": "SAMPLE-003", "customer": "Sample Oakline Retail", "dueDate": "2026-12-12", "amountMinor": 2700000, "receivedMinor": 0 }
+  ]
+}
